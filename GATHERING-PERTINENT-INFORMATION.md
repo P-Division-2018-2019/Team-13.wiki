@@ -95,7 +95,7 @@ Oscam was founded in 1938 and was the first in the world to create and patent au
 
 2. Size of the machine = 1\*1\*1 cubic meter.
 
-3. Time in which it should be ready = 3months.
+3. Time in which it should be ready = 3 months.
 
 4. Number of shapes in which bar can be bend = 3.
 
@@ -107,7 +107,7 @@ Oscam was founded in 1938 and was the first in the world to create and patent au
 
 1. store the wires/bars in the form of bundles
 
-2. feed the wire to the machine.
+2. feed the wire into the machine.
 
 3. bending the bar/wire.
 
