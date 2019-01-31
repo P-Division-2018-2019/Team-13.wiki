@@ -76,7 +76,7 @@ Link : [https://www.youtube.com/watch?v=HPQbKTJPsU4](https://www.youtube.com/wat
 | 1 | The machine should bend the bar. |   |   | $  |
 | 2 | Stiff Aluminium wire of Dimensions: 2-3 mm diameter is to be bent. |   | $ |   |
 | 3 | The size of the machine should be 1\*1\*1 cubic meter. |   | $ |   |
-| 4 | The product should be built within 3 months. |   | $ |   |
+| 4 | The product should be built within 12 weeks. |   | $ |   |
 | 5 | Alternating current should be used as power source. |   | $ |   |
 | 6 | The cost product should be 3000 rupees. |   | $ |   |
 | 7 | Yes, for storage it should be bent in the form of roll. |   |   | $ |
@@ -113,7 +113,7 @@ Link : [https://www.youtube.com/watch?v=HPQbKTJPsU4](https://www.youtube.com/wat
 
 2. Size of the machine = 1\*1\*1 cubic meter.
 
-3. Time in which it should be ready = 3 months.
+3. Time in which it should be ready = 12 weeks.
 
 4. Number of shapes in which bar can be bend = 3.
 
