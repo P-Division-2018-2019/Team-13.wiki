@@ -32,6 +32,18 @@ Oscam was founded in 1938 and was the first in the world to create and patent au
  Today Oscam, with it&#39;s wide range of products and decades of experience, is able to cover every need in the processing of reinforced concrete rods, from smaller machines to larger plants.
 
  ![oscam](https://github.com/P-Division-2018-2019/Team-13/blob/master/Resources/Images/168354-9658474.jpg?raw=true)
+
+###  **Some DIY projects on Youtube**
+
+### 1. 3-D wire bending machine using Arduino
+
+This wire bending bot bends the metal wire as per the instructed program. The mechanical parts used are plywood, 3-D printed parts like gears and clamps, copper tube, bearings, nuts and bolts. Also electronic parts consist of Arduino mini pro, dc motors, LM7805 motor driver, capacitors, Nema17 and Nema23 stepper motor.
+
+Its 2 Nema motors helps it to bend the wire in all three axis(x, y and z axis). The dc motor helps in moving the pin up and down while another dc motor is used to straighten and feed the wire into the copper tube. The wire is stored by rolling it around a roller.
+
+Link : [https://www.youtube.com/watch?v=HPQbKTJPsU4](https://www.youtube.com/watch?v=HPQbKTJPsU4)
+
+
 ### Need statement:"Bar Bending machine"
 ### Designers: Pranav, Adnan, Payal, Jahnavi 
 ### Clients: miss. Preeti Baligar  
@@ -82,7 +94,7 @@ Oscam was founded in 1938 and was the first in the world to create and patent au
 | --- | --- | --- | --- | --- | --- |
 | Cost efficient |       \* |         1 |        0 |         0 |          1 |
 | Portability |       0 |         \* |        0 |         0 |          0 |
-| Safety |       1 |          1 |        \* |         1 |          3|
+| Safety |       0 |          1 |        \* |         1 |          2 |
 | Multiple shape |       0 |          1 |         0 |         \* |          1 |
 
 ## Problem definition (v1.1) :
