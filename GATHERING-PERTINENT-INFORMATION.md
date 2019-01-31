@@ -69,7 +69,7 @@ Oscam was founded in 1938 and was the first in the world to create and patent au
 | 11 | Yes, it should cut the wire automatically |   |   | $ |
 | 12 | It should have no sharp edges and toxic materials. | $ |   |   |
 
-## Prepare a list of design objectives:
+## List of design objectives:
 
 1. Bar bending machine must be safe (no sharp edges, use of non-toxic materials).
 2. It must be portable.
@@ -89,7 +89,7 @@ Oscam was founded in 1938 and was the first in the world to create and patent au
 
 &quot;Design a safe bar bending machine which is cost effective, can bend bar/wire in multiple shapes and is portable&quot;.
 
-## Identify constraints:
+## Constraints identifies:
 
 1. Cost of the machine = 7000.
 
@@ -103,7 +103,7 @@ Oscam was founded in 1938 and was the first in the world to create and patent au
 
  &quot;Design a safe bar bending machine which is cost effective, can bend bar/wire in multiple shapes and is portable&quot;. The size of the machine should not be more than 1\*1\*1 meter cube. The machine should be able to bend the bar/wire in three different shapes. The machine should be manufactured in three months and it should not cost more than 7000 rupees.
 
-## Establish functions:
+## Functions to be established:
 
 1. store the wires/bars in the form of bundles
 
