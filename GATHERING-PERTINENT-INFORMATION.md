@@ -33,7 +33,9 @@ Oscam was founded in 1938 and was the first in the world to create and patent au
 
  ![oscam](https://github.com/P-Division-2018-2019/Team-13/blob/master/Resources/Images/168354-9658474.jpg?raw=true)
 
+### Designers: Pranav, Adnan, Payal, Jahnavi 
 
+### Clients: miss. Preeti Baligar   
 
 | Q. no. | Questions |
 | --- | --- |
