@@ -1,4 +1,4 @@
-Welcome to the Team-13 wiki!
+# Welcome to the Team-13 wiki!
 
 # Index
 ## 1. [Need Statement](https://github.com/P-Division-2018-2019/Team-13/wiki/Need-Statement)
