@@ -90,7 +90,7 @@ Oscam was founded in 1938 and was the first in the world to create and patent au
 
 1. Cost of the machine = 7000.
 
-2. Size of the machine = 1\*1\*1 meter.
+2. Size of the machine = 1\*1\*1 meter cube.
 
 3. Time in which it should be ready = 3months.
 
