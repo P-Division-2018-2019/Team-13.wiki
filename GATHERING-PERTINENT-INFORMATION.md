@@ -19,7 +19,7 @@ Set on a wide body with a heavy duty gearbox, JAYMAC Bar Bending Machines boast 
 
 ### STEEL REBAR BENDING MACHINE
 
-Sona bar bending machine is available in manual, semi-automatic and automatic modes. The diameter of the plate is 360 mm. It can bend the rebars of diameter 6 to 32 mm. Its speed depends on the angle to which the bar is needed to be bent and the length between bends, but on an average it can do 5 – 10 bends/minute.
+Sona rebar bending machine is available in manual, semi-automatic and automatic modes. The diameter of the plate is 360 mm. It can bend the rebars of diameter 6 to 32 mm. Its speed depends on the angle to which the bar is needed to be bent and the length between bends, but on an average it can do 5 – 10 bends/minute.
 
  Loaded with a motor of 415V and 3.17 kWh power rating it takes 3-phase AC for power input. It weighes 420 kg. [2]
 
