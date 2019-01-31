@@ -41,7 +41,11 @@ This wire bending bot bends the metal wire as per the instructed program. The me
 
 Its 2 Nema motors helps it to bend the wire in all three axis(x, y and z axis). The dc motor helps in moving the pin up and down while another dc motor is used to straighten and feed the wire into the copper tube. The wire is stored by rolling it around a roller.
 
+![](https://i.ibb.co/5x3f4pj/rsz-52043330-681a7600-2565-11e9-8bb9-22f4add4cb2e.jpg)
+
 Link : [https://www.youtube.com/watch?v=HPQbKTJPsU4](https://www.youtube.com/watch?v=HPQbKTJPsU4)
+
+
 
 
 ### Need statement:"Bar Bending machine"
