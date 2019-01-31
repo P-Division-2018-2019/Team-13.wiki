@@ -46,7 +46,7 @@ Its 2 Nema motors helps it to bend the wire in all three axis(x, y and z axis). 
 Link : [https://www.youtube.com/watch?v=HPQbKTJPsU4](https://www.youtube.com/watch?v=HPQbKTJPsU4)
 
 
-
+***
 
 ### Need statement:"Bar Bending machine"
 ### Designers: Pranav, Adnan, Payal, Jahnavi 
