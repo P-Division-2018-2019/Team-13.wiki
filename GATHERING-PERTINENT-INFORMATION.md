@@ -32,7 +32,7 @@ Oscam was founded in 1938 and was the first in the world to create and patent au
  Today Oscam, with it&#39;s wide range of products and decades of experience, is able to cover every need in the processing of reinforced concrete rods, from smaller machines to larger plants.
 
  ![oscam](https://github.com/P-Division-2018-2019/Team-13/blob/master/Resources/Images/168354-9658474.jpg?raw=true)
-
+### Need statement:"Bar Bending machine"
 ### Designers: Pranav, Adnan, Payal, Jahnavi 
 ### Clients: miss. Preeti Baligar  
  
