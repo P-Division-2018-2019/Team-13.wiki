@@ -1,4 +1,4 @@
-# **GATHERING PERTINENT INFORMATION**
+
 ## Bar bending machine
 ***
 Bar bending machine is a semi-automatic, durable, fast and cost effective machine, used for bending reinforcement bars and various forms of round bars.
