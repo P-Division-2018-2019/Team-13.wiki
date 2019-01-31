@@ -67,23 +67,25 @@ Link : [https://www.youtube.com/watch?v=HPQbKTJPsU4](https://www.youtube.com/wat
 | 10 | Will the wire/bar be already straight? |
 | 11 | Should the machine cut the wire automatically? |
 | 12 | Any safety features needed? |
+| 13 | How should the user give input regarding the shapes? |
 
 
 
 | S.No | Answers | O | C | F |
 | --- | --- | --- | --- | --- |
 | 1 | The machine should bend the bar. |   |   | $  |
-| 2 | Stiff type of wire is to be bent. |   | $ |   |
-| 3 | The size of the machine should be 1\*1\*1cubic meter. |   | $ |   |
+| 2 | Stiff Aluminium wire of Dimensions: 2-3 mm diameter is to be bent. |   | $ |   |
+| 3 | The size of the machine should be 1\*1\*1 cubic meter. |   | $ |   |
 | 4 | The product should be built within 3 months. |   | $ |   |
 | 5 | Alternating current should be used as power source. |   | $ |   |
-| 6 | The cost product should be 7000rupees. |   | $ |   |
+| 6 | The cost product should be 3000 rupees. |   | $ |   |
 | 7 | Yes, for storage it should be bent in the form of roll. |   |   | $ |
 | 8 | Yes, the machine should be portable. | $ |   |   |
-| 9 | The machines should be able to make at least 3 shapes. | $ |   |   |
+| 9 | The machines should be able to make at least 3 shapes namely Square,rectangle and triangle. | $ |   |   |
 | 10 | NO, it&#39;ll be rolled, the machine will straighten it |   |   | $ |
-| 11 | Yes, it should cut the wire automatically |   |   | $ |
+| 11 | No, it will not cut the wire automatically |   |   | $ |
 | 12 | It should have no sharp edges and toxic materials. | $ |   |   |
+| 13 | User to be provided with buttons for input |  |   | $ |
 
 ## List of design objectives:
 
@@ -125,10 +127,11 @@ Link : [https://www.youtube.com/watch?v=HPQbKTJPsU4](https://www.youtube.com/wat
 
 2. feed the wire into the machine.
 
-3. bending the bar/wire.
+3. Take input from the user using the buttons provided.
 
-4. cutting the wire after bending.
+4. bending the bar/wire.
+
 
 ## Revised problem definition (v.13):
 
- &quot;Design a **safe** bar bending machine which is **cost effective** , can bend bar/wire in **multiple shapes** and is **portable**&quot;. The **size of the machine** should not be more than **1\*1\*1 cubic meter**. The machine should be able to **bend the bar/wire in three different shapes**. The machine should be manufactured in **three months** and it should not **cost** more than **7000 rupees**. It should take the **input** from the user and make the shapes by **bending** the wire accordingly. It should **store** the wires in bundles and **feed** it to the machine after making it **straight**. And at last it should **cut** the wire after bending the wire&quot;.
+ &quot;Design a **safe** bar bending machine which is **cost effective** , can bend bar/wire in **multiple shapes** and is **portable**&quot;. The **size of the machine** should not be more than **1\*1\*1 cubic meter**. The machine should be able to **bend the bar/wire in three different shapes**. The machine should be manufactured in **12 weeks** and it should not **cost** more than **3000 rupees**. It should take the **input** from the user **using the buttons** provided and pull the wire from the storage, straighten the wire to make the shapes by **bending** the wire accordingly. &quot;
