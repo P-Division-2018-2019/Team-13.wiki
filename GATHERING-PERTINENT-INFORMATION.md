@@ -101,7 +101,7 @@ Oscam was founded in 1938 and was the first in the world to create and patent au
 
 ## Revised problem definition (v1.2) :
 
- &quot;Design a safe bar bending machine which is cost effective, can bend bar/wire in multiple shapes and is portable&quot;. The size of the machine should not be more than 1\*1\*1 meter cube. The machine should be able to bend the bar/wire in three different shapes. The machine should be manufactured in three months and it should not cost more than 7000 rupees.
+ &quot;Design a safe bar bending machine which is cost effective, can bend bar/wire in multiple shapes and is portable&quot;. The size of the machine should not be more than 1\*1\*1 cubic meter. The machine should be able to bend the bar/wire in three different shapes. The machine should be manufactured in three months and it should not cost more than 7000 rupees.
 
 ## Functions to be established:
 
