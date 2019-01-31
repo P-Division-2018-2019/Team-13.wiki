@@ -82,7 +82,7 @@ Oscam was founded in 1938 and was the first in the world to create and patent au
 | --- | --- | --- | --- | --- | --- |
 | Cost efficient |       \* |         1 |        0 |         0 |          1 |
 | Portability |       0 |         \* |        0 |         0 |          0 |
-| Safety |       0 |          1 |        \* |         1 |          2 |
+| Safety |       1 |          1 |        \* |         1 |          3|
 | Multiple shape |       0 |          1 |         0 |         \* |          1 |
 
 ## Problem definition (v1.1) :
