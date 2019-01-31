@@ -101,7 +101,7 @@ Oscam was founded in 1938 and was the first in the world to create and patent au
 
 ## Revised problem definition (v1.2) :
 
- &quot;Design a safe bar bending machine which is cost effective, can bend bar/wire in multiple shapes and is portable&quot;. The size of the machine should not be more than 1\*1\*1 meters. The machine should be able to bend the bar/wire in three different shapes. The machine should be manufactured in three months and it should not cost more than 7000 rupees.
+ &quot;Design a safe bar bending machine which is cost effective, can bend bar/wire in multiple shapes and is portable&quot;. The size of the machine should not be more than 1\*1\*1 meter cube. The machine should be able to bend the bar/wire in three different shapes. The machine should be manufactured in three months and it should not cost more than 7000 rupees.
 
 ## Establish functions:
 
@@ -115,4 +115,4 @@ Oscam was founded in 1938 and was the first in the world to create and patent au
 
 ## Revised problem definition (v.13):
 
- &quot;Design a **safe** bar bending machine which is **cost effective** , can bend bar/wire in **multiple shapes** and is **portable**&quot;. The **size of the machine** should not be more than **1\*1\*1 meter**. The machine should be able to **bend the bar/wire in three different shapes**. The machine should be manufactured in **three months** and it should not **cost** more than **7000 rupees**. It should take the **input** from the user and make the shapes by **bending** the wire accordingly. It should **store** the wires in bundles and **feed** it to the machine after making it **straight**. And at last it should **cut** the wire after bending the wire&quot;.
+ &quot;Design a **safe** bar bending machine which is **cost effective** , can bend bar/wire in **multiple shapes** and is **portable**&quot;. The **size of the machine** should not be more than **1\*1\*1 meter cube**. The machine should be able to **bend the bar/wire in three different shapes**. The machine should be manufactured in **three months** and it should not **cost** more than **7000 rupees**. It should take the **input** from the user and make the shapes by **bending** the wire accordingly. It should **store** the wires in bundles and **feed** it to the machine after making it **straight**. And at last it should **cut** the wire after bending the wire&quot;.
