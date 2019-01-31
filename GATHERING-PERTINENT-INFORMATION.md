@@ -58,7 +58,7 @@ Oscam was founded in 1938 and was the first in the world to create and patent au
 | --- | --- | --- | --- | --- |
 | 1 | The machine should bend the bar. |   |   | $  |
 | 2 | Stiff type of wire is to be bent. |   | $ |   |
-| 3 | The size of the machine should be 1\*1\*1metre. |   | $ |   |
+| 3 | The size of the machine should be 1\*1\*1cubic meter. |   | $ |   |
 | 4 | The product should be built within 3 months. |   | $ |   |
 | 5 | Alternating current should be used as power source. |   | $ |   |
 | 6 | The cost product should be 7000rupees. |   | $ |   |
