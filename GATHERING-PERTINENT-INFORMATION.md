@@ -124,7 +124,7 @@ Link : [https://www.youtube.com/watch?v=HPQbKTJPsU4](https://www.youtube.com/wat
 
 ## Revised problem definition (v1.2) :
 
- &quot;Design a safe bar bending machine which is cost effective, can bend bar/wire in multiple shapes and is portable&quot;. The size of the machine should not be more than 1\*1\*1 cubic meter. The machine should be able to bend the bar/wire in three different shapes. The machine should be designed in three months and it should not cost more than 3000 rupees.
+ &quot;Design a safe bar bending machine which is cost effective, can bend bar/wire in multiple shapes and is portable&quot;. The size of the machine should not be more than 1\*1\*1 cubic meter. The machine should be able to bend the bar/wire in three different shapes. The machine should be designed within 12 weeks and it should not cost more than 3000 rupees.
 
 ## Functions to be established:
 
