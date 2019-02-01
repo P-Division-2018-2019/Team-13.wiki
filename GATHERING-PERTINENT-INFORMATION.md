@@ -134,7 +134,7 @@ Link : [https://www.youtube.com/watch?v=HPQbKTJPsU4](https://www.youtube.com/wat
 
 3. Take input from the user using the buttons provided.
 
-4. bending the bar/wire.
+4. bending the bar/wire in 3 different shapes.
 
 
 ## Revised problem definition (v.13):
