@@ -81,7 +81,7 @@ Link : [https://www.youtube.com/watch?v=HPQbKTJPsU4](https://www.youtube.com/wat
 | 6 | The cost product should be 3000 rupees. |   | $ |   |
 | 7 | Yes, for storage it should be bent in the form of roll. |   |   | $ |
 | 8 | Yes, the machine should be portable. | $ |   |   |
-| 9 | The machines should be able to make at least 3 shapes namely Square,rectangle and triangle. | $ |   |   |
+| 9 | The machines should be able to make at least 3 shapes namely Square (5cm X 5cm),circle (radius:5cm) and triangle (5cm X 5cm X 5cm). | $ |   |   |
 | 10 | NO, it&#39;ll be rolled, the machine will straighten it |   |   | $ |
 | 11 | No, it will not cut the wire automatically |   |   | $ |
 | 12 | It should have no sharp edges and toxic materials. | $ |   |   |
@@ -109,7 +109,7 @@ Link : [https://www.youtube.com/watch?v=HPQbKTJPsU4](https://www.youtube.com/wat
 
 ## Constraints identifies:
 
-1. Cost of the machine = 7000.
+1. Cost of the machine = 3000.
 
 2. Size of the machine = 1\*1\*1 cubic meter.
 
@@ -117,9 +117,14 @@ Link : [https://www.youtube.com/watch?v=HPQbKTJPsU4](https://www.youtube.com/wat
 
 4. Number of shapes in which bar can be bend = 3.
 
+5. Dimensions of shapes:-
+    - Square: (5 X 5) .
+    - Circle: radius 5 cm.
+    - Triangle(equilateral): 5cm each side
+
 ## Revised problem definition (v1.2) :
 
- &quot;Design a safe bar bending machine which is cost effective, can bend bar/wire in multiple shapes and is portable&quot;. The size of the machine should not be more than 1\*1\*1 cubic meter. The machine should be able to bend the bar/wire in three different shapes. The machine should be manufactured in three months and it should not cost more than 7000 rupees.
+ &quot;Design a safe bar bending machine which is cost effective, can bend bar/wire in multiple shapes and is portable&quot;. The size of the machine should not be more than 1\*1\*1 cubic meter. The machine should be able to bend the bar/wire in three different shapes. The machine should be manufactured in three months and it should not cost more than 3000 rupees.
 
 ## Functions to be established:
 
@@ -134,4 +139,4 @@ Link : [https://www.youtube.com/watch?v=HPQbKTJPsU4](https://www.youtube.com/wat
 
 ## Revised problem definition (v.13):
 
- &quot;Design a **safe** bar bending machine which is **cost effective** , can bend bar/wire in **multiple shapes** and is **portable**&quot;. The **size of the machine** should not be more than **1\*1\*1 cubic meter**. The machine should be able to **bend the bar/wire in three different shapes**. The machine should be manufactured in **12 weeks** and it should not **cost** more than **3000 rupees**. It should take the **input** from the user **using the buttons** provided and pull the wire from the storage, straighten the wire to make the shapes (Square,Triangle,Circle) by **bending** the wire accordingly. &quot;
+ &quot;Design a **safe** bar bending machine which is **cost effective** , can bend bar/wire in **multiple shapes** and is **portable**&quot;. The **size of the machine** should not be more than **1\*1\*1 cubic meter**. The machine should be able to **bend the bar/wire in three different shapes [Square(5X5),Circle(r=5cm), Triangle(5cm each side)]**. The machine should be manufactured in **12 weeks** and it should not **cost** more than **3000 rupees**. It should take the **input** from the user **using the buttons** provided and pull the wire from the storage, straighten the wire to make the shapes **(Square,Triangle,Circle)** by **bending** the wire accordingly. &quot;
