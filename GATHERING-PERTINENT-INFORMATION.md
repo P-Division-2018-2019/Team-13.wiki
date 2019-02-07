@@ -118,7 +118,7 @@ Link : [https://www.youtube.com/watch?v=HPQbKTJPsU4](https://www.youtube.com/wat
 4. Number of shapes in which bar can be bend = 3.
 
 5. Dimensions of shapes:-
-    - Square: (5 X 5) .
+    - Square: (5 X 5)square centimeter .
     - Circle: radius 5 cm.
     - Triangle(equilateral): 5cm each side
 
