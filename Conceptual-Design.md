@@ -13,7 +13,9 @@
 ![](https://github.com/P-Division-2018-2019/Team-13/blob/master/Resources/Images/conceptual%20design/Capture1.PNG?raw=true)
 
 **Functional tree**
+![functree](https://github.com/P-Division-2018-2019/Team-13/blob/master/Resources/Images/conceptual%20design/Capture.PNG?raw=true)
 
 **MORPHOLOGICAL CHART**
+[https://github.com/P-Division-2018-2019/Team-13/blob/master/Resources/Images/conceptual%20design/Morph.PNG?raw=true](Morph)
 
 **Conceptual designs**
