@@ -1,1 +1,1 @@
-[Latest Update: Conceptual design](https://github.com/P-Division-2018-2019/Team-13/wiki/Conceptual-Design#task-22-lists-of-inputs-and-outputs-of-the-system)
+[Latest Update: Conceptual design](https://github.com/P-Division-2018-2019/Team-13/wiki/Conceptual-Design)
