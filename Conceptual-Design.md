@@ -6,18 +6,18 @@
 | Wire In Raw Shape | Mechanical Energy |
 | User Input | Notification |
 
-##**Black Box**
+## **Black Box**
 ![](https://github.com/P-Division-2018-2019/Team-13/blob/master/Resources/Images/conceptual%20design/bb.PNG?raw=true)
 
-##**Glass Box Representation**
+## **Glass Box Representation**
 ![](https://github.com/P-Division-2018-2019/Team-13/blob/master/Resources/Images/conceptual%20design/Capture1.PNG?raw=true)
 
-##**Functional tree**
+## **Functional tree**
 ![functree](https://github.com/P-Division-2018-2019/Team-13/blob/master/Resources/Images/conceptual%20design/Capture.PNG?raw=true)
 
-##**MORPHOLOGICAL CHART**
+## **MORPHOLOGICAL CHART**
 
 ![Morphological Chart](https://github.com/P-Division-2018-2019/Team-13/blob/master/Resources/Images/conceptual%20design/Morph.v1.PNG?raw=true)
 
 
-##**Conceptual designs**
+## **Conceptual designs**
