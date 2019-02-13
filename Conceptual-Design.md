@@ -1,6 +1,4 @@
-## Task 2.2
-
-**Lists of inputs and outputs of the system.**
+## Task 2.2 **Lists of inputs and outputs of the system.**
 
 | Input | Output |
 | --- | --- |
