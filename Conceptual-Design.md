@@ -17,6 +17,7 @@
 
 **MORPHOLOGICAL CHART**
 
-![](https://github.com/P-Division-2018-2019/Team-13/blob/master/Resources/Images/conceptual%20design/Morph.PNG?raw=true)
+![Morphological Chart](https://github.com/P-Division-2018-2019/Team-13/blob/master/Resources/Images/conceptual%20design/Morph.v1.PNG?raw=true)
+
 
 **Conceptual designs**
