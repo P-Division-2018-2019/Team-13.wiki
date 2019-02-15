@@ -2,8 +2,8 @@
 
 | Input | Output |
 | --- | --- |
-| Electrical Energy | Wire in different shape |
-| Wire In Raw Shape | Mechanical Energy |
+| Electrical Energy | Mechanical energy |
+| Wire In Raw Shape |wire in different shapes|
 | User Input | Notification |
 
 ## **Black Box**
