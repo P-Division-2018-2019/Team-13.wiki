@@ -1,11 +1,11 @@
-**Below are identified and prioritised objectives**
+### **Below are identified and prioritised objectives**
 
 1. Safety
 2. Cost effective
 3. Multiple shapes
 4. Portability
 
-**Assign Weightage for the stated Objectives**
+### **Assign Weightage for the stated Objectives**
 
 |                 **Objectives** |                   **Weightage** |
 | --- | --- |
@@ -14,7 +14,7 @@
 |                   Multiple shapes   |                       6 |
 |                    Portability |                        5 |
 
-**PUGH CHART**
+### **PUGH CHART**
 
 | **Objectives** | **Weightage** | **Design idea** **1**| **Design idea** **2** | **Design idea** **3**| **Design idea** **4** |
 | --- | --- | --- | --- | --- | --- |
@@ -26,7 +26,7 @@
 |   **-score** |   |           0  |           0 |           -28 |           0 |
 |   **Total** |   |               31 |           0 |           -28 |          18 |
 
-The best concept selected is **Design idea 1 .**
+#### The best concept selected is **Design idea 1 .**
 
 
 
@@ -38,7 +38,7 @@ The best concept selected is **Design idea 1 .**
 
 
 
-**Justification**
+### **Justification**
 
 | **Design idea no.** | **Objective** | **Score given** | **justification** |
 | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ The best concept selected is **Design idea 1 .**
 |  | Multiple shapes | + | It can also make the same shapes as of concept 2 but much more faster and easily. |
 |  | Portability | + | The parts used are much lighter and can be moved easily. |
 
-**Identified Sub System:**
+### **Identified Sub System:**
 
 | **Identified Sub Systems list        Sl.No** | **Sub System name** |
 | --- | --- |
@@ -67,3 +67,71 @@ The best concept selected is **Design idea 1 .**
 | 2 | Feeding and straightening unit |
 | 3 | Input(processing) unit |
 | 4 | Bending unit |
+
+### **Identified Subsystems**
+- Storage and feeding
+- Input and Processing
+- Bending
+
+### **Clustering of Sub-functions**
+
+![](https://user-images.githubusercontent.com/46955956/53151772-fc628080-35d9-11e9-873d-f7173997d86a.jpg)
+
+***
+
+
+**Component Hierarchy**
+![](https://user-images.githubusercontent.com/46955956/53151795-04222500-35da-11e9-8541-fc11e101ea5e.jpg)
+
+***
+
+
+### **Interaction Details:**
+
+| Sub System 1  | Sub System 2 | Sub system 3 | Sub System 4 |
+| --- | --- | --- | --- |
+| Energy Interaction | Yes | No | No |
+| Data Interaction | No | No | No |
+| Material Interaction | Yes | No | Yes |
+| Spatial Interaction | Yes | No | No |
+
+
+Explanation: There is energy, material and spatial interaction between subsystem 1 and subsystem 2 and there is a material interaction between subsystem 1 and 4. The mechanical energy is required to pull the wire from the storage roller and the wires are passed into feeding rollers. Since the length of wire is limited the bending and storing unit must be closer. The same wire is passing from storage roller to copper tube.
+
+
+
+| Sub System 2  | Sub System 1 | Sub system 3 | Sub System 4 |
+| --- | --- | --- | --- |
+| Energy Interaction | Yes | Yes | Yes |
+| Data Interaction | No | Yes | No |
+| Material Interaction | Yes | No | Yes |
+| Spatial Interaction | Yes | No | No |
+
+
+Explanation: material is passed into the feeder by mechanical energy. Within subsystem 2 and 3 there is a data (shape of the wire) flow through electrical energy. Within subsystem 2 and 4 wire as a material is passed to feeder by using mechanical energy.
+
+
+
+
+
+| Sub System 3  | Sub System 1 | Sub system 2 | Sub System 4 |
+| --- | --- | --- | --- |
+| Energy Interaction | No | Yes | No |
+| Data Interaction | No | Yes | yes |
+| Material Interaction | No | No | No |
+| Spatial Interaction | No | No | No |
+
+
+Explanation: Within subsystem 2 and 3 there is a data (shape of the wire) flow through electrical energy. There is data interaction between subsystem 3 and 4. The data is flows through input into the bender to bend the wire in according shapes.
+
+
+
+| Sub System 4  | Sub System 1 | Sub system 2 | Sub System 3 |
+| --- | --- | --- | --- |
+| Energy Interaction | No | Yes | No |
+| Data Interaction | No | No | yes |
+| Material Interaction | Yes | Yes | No |
+| Spatial Interaction | No | No | No |
+
+
+Explanation: there is a material interaction between subsystem 4 and 1. The wire is passed into bender through storage unit for bending. Within subsystem 2 and 4 wire as a material is passed to feeder by using mechanical energy. There is data interaction between subsystem 3 and 4. The data is flows through input into the bender to bend the wire in according shapes.
