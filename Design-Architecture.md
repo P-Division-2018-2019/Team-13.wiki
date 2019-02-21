@@ -79,7 +79,8 @@
 | 4 | Bending unit |
 
 ### **Identified Subsystems**
-- Storage and feeding
+- Storage 
+- Feeding and Straighten
 - Input and Processing
 - Bending
 
@@ -88,7 +89,7 @@
 
 ### **Clustering of Sub-functions**
 
-![](https://user-images.githubusercontent.com/46955956/53151772-fc628080-35d9-11e9-873d-f7173997d86a.jpg)
+![](https://user-images.githubusercontent.com/46955956/53156656-df33af00-35e5-11e9-803b-b5523870c4f2.jpg)
 
 ***
 
