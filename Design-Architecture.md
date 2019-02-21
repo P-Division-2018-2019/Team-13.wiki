@@ -5,6 +5,8 @@
 3. Multiple shapes
 4. Portability
 
+***
+
 ### **Assign Weightage for the stated Objectives**
 
 |                 **Objectives** |                   **Weightage** |
@@ -13,6 +15,9 @@
 |                  Cost effective |                       7 |
 |                   Multiple shapes   |                       6 |
 |                    Portability |                        5 |
+
+
+***
 
 ### **PUGH CHART**
 
@@ -29,6 +34,8 @@
 #### The best concept selected is **Design idea 1 .**
 
 
+
+***
 
 
 
@@ -59,6 +66,9 @@
 |  | Multiple shapes | + | It can also make the same shapes as of concept 2 but much more faster and easily. |
 |  | Portability | + | The parts used are much lighter and can be moved easily. |
 
+
+***
+
 ### **Identified Sub System:**
 
 | **Identified Sub Systems list        Sl.No** | **Sub System name** |
@@ -72,6 +82,9 @@
 - Storage and feeding
 - Input and Processing
 - Bending
+
+
+***
 
 ### **Clustering of Sub-functions**
 
@@ -96,7 +109,7 @@
 | Spatial Interaction | Yes | No | No |
 
 
-Explanation: There is energy, material and spatial interaction between subsystem 1 and subsystem 2 and there is a material interaction between subsystem 1 and 4. The mechanical energy is required to pull the wire from the storage roller and the wires are passed into feeding rollers. Since the length of wire is limited the bending and storing unit must be closer. The same wire is passing from storage roller to copper tube.
+**Explanation:** There is energy, material and spatial interaction between subsystem 1 and subsystem 2 and there is a material interaction between subsystem 1 and 4. The mechanical energy is required to pull the wire from the storage roller and the wires are passed into feeding rollers. Since the length of wire is limited the bending and storing unit must be closer. The same wire is passing from storage roller to copper tube.
 
 
 
@@ -108,7 +121,7 @@ Explanation: There is energy, material and spatial interaction between subsystem
 | Spatial Interaction | Yes | No | No |
 
 
-Explanation: material is passed into the feeder by mechanical energy. Within subsystem 2 and 3 there is a data (shape of the wire) flow through electrical energy. Within subsystem 2 and 4 wire as a material is passed to feeder by using mechanical energy.
+**Explanation:** material is passed into the feeder by mechanical energy. Within subsystem 2 and 3 there is a data (shape of the wire) flow through electrical energy. Within subsystem 2 and 4 wire as a material is passed to feeder by using mechanical energy.
 
 
 
@@ -122,7 +135,7 @@ Explanation: material is passed into the feeder by mechanical energy. Within sub
 | Spatial Interaction | No | No | No |
 
 
-Explanation: Within subsystem 2 and 3 there is a data (shape of the wire) flow through electrical energy. There is data interaction between subsystem 3 and 4. The data is flows through input into the bender to bend the wire in according shapes.
+**Explanation:** Within subsystem 2 and 3 there is a data (shape of the wire) flow through electrical energy. There is data interaction between subsystem 3 and 4. The data is flows through input into the bender to bend the wire in according shapes.
 
 
 
@@ -134,4 +147,4 @@ Explanation: Within subsystem 2 and 3 there is a data (shape of the wire) flow t
 | Spatial Interaction | No | No | No |
 
 
-Explanation: there is a material interaction between subsystem 4 and 1. The wire is passed into bender through storage unit for bending. Within subsystem 2 and 4 wire as a material is passed to feeder by using mechanical energy. There is data interaction between subsystem 3 and 4. The data is flows through input into the bender to bend the wire in according shapes.
+**Explanation:** there is a material interaction between subsystem 4 and 1. The wire is passed into bender through storage unit for bending. Within subsystem 2 and 4 wire as a material is passed to feeder by using mechanical energy. There is data interaction between subsystem 3 and 4. The data is flows through input into the bender to bend the wire in according shapes.
