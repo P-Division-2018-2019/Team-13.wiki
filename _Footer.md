@@ -1,1 +1,1 @@
-[Latest Update: Conceptual design](https://github.com/P-Division-2018-2019/Team-13/wiki/Conceptual-Design)
+[Latest Update: Design architecture](https://github.com/P-Division-2018-2019/Team-13/wiki/Design-Architecture)
