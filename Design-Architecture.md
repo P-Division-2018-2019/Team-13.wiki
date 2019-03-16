@@ -73,14 +73,13 @@
 
 | **Identified Sub Systems list        Sl.No** | **Sub System name** |
 | --- | --- |
-| 1 | Storage unit |
-| 2 | Feeding and straightening unit |
-| 3 | Input(processing) unit |
-| 4 | Bending unit |
+| 1 | feeding |
+| 2 | input(processing) unit |
+| 3 | bending unit |
+
 
 ### **Identified Subsystems**
-- Storage 
-- Feeding and Straighten
+- Feeding
 - Input and Processing
 - Bending
 
