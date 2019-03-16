@@ -12,7 +12,6 @@
 ## **Task 2.3 List of Functions**
 
 
-1. **Storage** : Storing wire
 
 1. **Feeding** : Giving wire as input to the bender
  
