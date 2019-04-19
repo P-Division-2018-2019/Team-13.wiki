@@ -74,15 +74,15 @@ Link : [https://www.youtube.com/watch?v=HPQbKTJPsU4](https://www.youtube.com/wat
 | S.No | Answers | O | C | F |
 | --- | --- | --- | --- | --- |
 | 1 | The machine should bend the bar. |   |   | $  |
-| 2 | Stiff Aluminium wire of Dimensions: 2-3 mm diameter is to be bent. |   | $ |   |
+| 2 | Stiff Aluminium wire of Dimensions: 1-1.5 mm diameter is to be bent. |   | $ |   |
 | 3 | The size of the machine should be 1\*1\*1 cubic meter. |   | $ |   |
 | 4 | The product should be built within 12 weeks. |   | $ |   |
 | 5 | Alternating current should be used as power source. |   | $ |   |
 | 6 | The cost product should be 3000 rupees. |   | $ |   |
-| 7 | Yes, for storage it should be bent in the form of roll. |   |   | $ |
+| 7 | No, there is no need of storing the wire. |   |   | $ |
 | 8 | Yes, the machine should be portable. | $ |   |   |
-| 9 | The machines should be able to make at least 3 shapes namely Square (5cm X 5cm),circle (radius:5cm) and triangle (5cm X 5cm X 5cm). | $ |   |   |
-| 10 | NO, it&#39;ll be rolled, the machine will straighten it |   |   | $ |
+| 9 | The machines should be able to make at least 3 shapes namely Square (5cm X 5cm),pentagon(side length=5cm) and triangle (5cm X 5cm X 5cm). | $ |   |   |
+| 10 | We will send straighten wire. No need of straightening process |   |   | $ |
 | 11 | No, it will not cut the wire automatically |   |   | $ |
 | 12 | It should have no sharp edges and toxic materials. | $ |   |   |
 | 13 | User to be provided with buttons for input |  |   | $ |
