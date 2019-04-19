@@ -128,15 +128,13 @@ Link : [https://www.youtube.com/watch?v=HPQbKTJPsU4](https://www.youtube.com/wat
 
 ## Functions to be established:
 
-1. store the wires/bars in the form of bundles
+1. feed the wire into the machine.
 
-2. feed the wire into the machine.
+2. Take input from the user using the buttons provided.
 
-3. Take input from the user using the buttons provided.
-
-4. bending the bar/wire in 3 different shapes.
+3. bending the bar/wire in 3 different shapes.
 
 
 ## Revised problem definition (v.13):
 
- &quot;Design a **safe** bar bending machine which is **cost effective** , can bend bar/wire in **multiple shapes** and is **portable**&quot;. The **size of the machine** should not be more than **1\*1\*1 cubic meter**. The machine should be able to **bend the bar/wire in three different shapes [Square (5 X 5 sqcm),Circle (of radius 5 cm),Triangle (5 cm each side)]**. The machine should be designed in **12 weeks** and it should not **cost** more than **3000 rupees**. It should take the **input** from the user **using the buttons** provided and pull the wire from the storage, straighten the wire to make the shapes **(Square,Triangle,Circle)** by **bending** the wire accordingly. &quot;
+ &quot;Design a **safe** bar bending machine which is **cost effective** , can bend bar/wire in **multiple shapes** and is **portable**&quot;. The **size of the machine** should not be more than **1\*1\*1 cubic meter**. The machine should be able to **bend the bar/wire in three different shapes [Square (5 X 5 sqcm),pentagon (of side length 5cm),Triangle (5 cm each side)]**. The machine should be designed in **12 weeks** and it should not **cost** more than **3000 rupees**. It should take the **input** from the user **using the buttons** provided and , bend the wire in different shapes accordingly **(Square,Triangle,Circle)** by **bending** the wire accordingly. &quot;
