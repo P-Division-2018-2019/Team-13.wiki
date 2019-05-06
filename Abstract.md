@@ -4,4 +4,4 @@
 
      The main objective of this project is to implement a bar bending machine in construction sites with less cost to existing machine and also to increase the productivity level. This system consist of actuators like DC motors, stepper motor, micro-controller like aurdino UNO,frame, buttons as major components. DC motors are used to feed the wire into the bending unit through the rollers. Stepper motor is used to bend the wire. Micro-controller to control the machine. Buttons are provided to give the input and accordingly it bends the wire.
 
-      The product is designed in such a way that it is fire and shock resistant and doesn't have sharp edges. It is cost effective. Any person can easily operate with any special skills, hence this product is user-friendly. Moreover it is easy to carry and can be used at any time and at any place.
+      * The product is designed in such a way that it is fire and shock resistant and doesn't have sharp edges. It is cost effective. Any person can easily operate with any special skills, hence this product is user-friendly. Moreover it is easy to carry and can be used at any time and at any place.
