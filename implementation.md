@@ -9,3 +9,6 @@
 | 1    |Foam sheet         |polyurethane                    | 30cm*15cm          |      2          |
 |2    |Bolts              |metal                           | 4*M4 100mm         |      10         |
 | 3    |nuts               |metal                           | 12*M4              |      10         |
+
+## Sprint 2
+## 3D model of subsystem 2
