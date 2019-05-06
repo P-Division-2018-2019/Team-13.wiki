@@ -4,7 +4,8 @@
 ![sprint1](https://user-images.githubusercontent.com/46952668/57223252-13364200-7023-11e9-9cbc-729f3e779341.PNG)
 
 ## Bill of materials
+-|-|-|-|-
 |Sl.no  |Part name          |Material with which part is made| Description        |Quantity required|
-|  1    |Foam sheet         |polyurethane                    | 30cm*15cm          |      2          |
-|  2    |Bolts              |metal                           | 4*M4 100mm         |      10         |
-|  3    |nuts               |metal                           | 12*M4              |      10         |
+ | 1    |Foam sheet         |polyurethane                    | 30cm*15cm          |      2          |
+ |2    |Bolts              |metal                           | 4*M4 100mm         |      10         |
+| 3    |nuts               |metal                           | 12*M4              |      10         |
