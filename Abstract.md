@@ -1,4 +1,4 @@
-    **# ###  Abstract:**
+*     **# ###  Abstract:**
 
      We present **"The Quadro Crusader, bar bending machine",** a platform to bend the wire in different shapes. Our project aims to deliver a full proof system capable of bending the wire approximately and handling the tasks accurately, which can reduce the time which will be taken by the human power.earlier, it was a tedious task to bend the wire for construction purposes. In 1938, Oscam created and patent automatic bar bending machine which brought a big revolution in this field. Today Oscam, with its wide range of product and decades of experience, is able to cover every need in the processing of reinforced concrete rods, from smaller machines to larger plants. 
 
