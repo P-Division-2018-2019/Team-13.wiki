@@ -36,3 +36,5 @@
 # 3D model of the system
 ![sys](https://user-images.githubusercontent.com/46952668/57270794-715a3800-70aa-11e9-9f49-15011a471e97.PNG)
 ## Flow chart:
+![flow_chart1](https://user-images.githubusercontent.com/46952668/57270891-d4e46580-70aa-11e9-8f73-47df72142c53.PNG)
+## Test plan
