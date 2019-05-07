@@ -88,13 +88,13 @@
 
 ### **Clustering of Sub-functions**
 
-![](https://user-images.githubusercontent.com/46955956/53156656-df33af00-35e5-11e9-803b-b5523870c4f2.jpg)
+![](https://github.com/P-Division-2018-2019/Team-13/blob/master/Resources/Images/finalUpdates/Capture.JPG?raw=true)
 
 ***
 
 
 **Component Hierarchy**
-![](https://user-images.githubusercontent.com/46955956/53151795-04222500-35da-11e9-8541-fc11e101ea5e.jpg)
+![](https://github.com/P-Division-2018-2019/Team-13/blob/master/Resources/Images/finalUpdates/new%20compo%20hier.PNG?raw=true)
 
 ***
 
