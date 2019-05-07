@@ -13,6 +13,7 @@
 ## Sprint 2
 ## 3D model of the subsystem 2
 ![sprint3](https://user-images.githubusercontent.com/46952668/57269718-1f171800-70a6-11e9-855f-874956285254.PNG)
+## Circuit diagram
 
 ## Bill of materials
 ![image](https://user-images.githubusercontent.com/46952668/57269923-fa6f7000-70a6-11e9-82a3-b71ce321b9a1.png)
