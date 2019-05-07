@@ -20,9 +20,15 @@
 ![image](https://user-images.githubusercontent.com/46952668/57269923-fa6f7000-70a6-11e9-82a3-b71ce321b9a1.png)
 
 
-
 ## Sprint 3
 ## 3D model of subsystem 3
 ![sprint2](https://user-images.githubusercontent.com/46952668/57224277-8c836400-7026-11e9-934d-eb3557b225e3.PNG)
 ## circut diagram
 ![cktdc](https://user-images.githubusercontent.com/46952668/57270469-06f4c800-70a9-11e9-8907-6706882538cf.PNG)
+## Bill of materials
+|Sl.no  |Part name          |Material with which part is made| Description        |Quantity required|
+|-------|-------------------|--------------------------------|--------------------|-----------------|
+|   1   |      rollers      |     nylon                      |    20mm            |        2        |
+|   2   |      DC           |      metal and copper          |     300rpm         |        2        |
+|   3   |Bolts              |metal                           | 4*M4 100mm         |      10         |
+|   4   |nuts               |metal                           | 12*M4              |      10         |
