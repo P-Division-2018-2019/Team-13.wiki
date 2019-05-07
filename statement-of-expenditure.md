@@ -19,5 +19,5 @@
 |   15 |    stepper driver                           |       1  |    180      |
 |   16 |    Relay                                    |       1  |    100      |
 |   17 |    Push buttons                             |       3  |     30      |
-|   18 |    Hull connectors                          |       2  |     60      |
-|      |                                             |     Total|    2,040    |
+|   18 |    Hull connectors                          |       2  |     30      |
+|      |                                             |     Total|    2,010    |
