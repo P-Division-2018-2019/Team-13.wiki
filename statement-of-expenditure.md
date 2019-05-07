@@ -20,4 +20,4 @@
 |   16 |    Relay                                    |       1  |    100      |
 |   17 |    Push buttons                             |       3  |     30      |
 |   18 |    Hull connectors                          |       2  |     60      |
-|                                                          Total|    2,040    |
+|      |                                                   Total|    2,040    |
