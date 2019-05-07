@@ -25,7 +25,8 @@
 ## 3D model of subsystem 3
 ![sprint2](https://user-images.githubusercontent.com/46952668/57224277-8c836400-7026-11e9-934d-eb3557b225e3.PNG)
 ## circut diagram
-![cktdc](https://user-images.githubusercontent.com/46952668/57270469-06f4c800-70a9-11e9-8907-6706882538cf.PNG)
+![image](https://user-images.githubusercontent.com/46952668/57298886-e4869d00-70f0-11e9-8d36-4b29430c9898.png)
+
 ## Bill of materials
 |Sl.no  |Part name          |Material with which part is made| Description        |Quantity required|
 |-------|-------------------|--------------------------------|--------------------|-----------------|
