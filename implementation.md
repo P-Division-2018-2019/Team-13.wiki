@@ -24,3 +24,5 @@
 ## Sprint 3
 ## 3D model of subsystem 3
 ![sprint2](https://user-images.githubusercontent.com/46952668/57224277-8c836400-7026-11e9-934d-eb3557b225e3.PNG)
+## circut diagram
+![cktdc](https://user-images.githubusercontent.com/46952668/57270469-06f4c800-70a9-11e9-8907-6706882538cf.PNG)
