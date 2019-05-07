@@ -11,5 +11,8 @@
 | 3    |nuts               |metal                           | 12*M4              |      10         |
 
 ## Sprint 2
+## 3D model of the subsystem 2
+
+## Sprint 2
 ## 3D model of subsystem 2
 ![sprint2](https://user-images.githubusercontent.com/46952668/57224277-8c836400-7026-11e9-934d-eb3557b225e3.PNG)
