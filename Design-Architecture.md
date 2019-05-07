@@ -101,50 +101,39 @@
 
 ### **Interaction Details:**
 
-| Sub System 1  | Sub System 2 | Sub system 3 | Sub System 4 |
-| --- | --- | --- | --- |
-| Energy Interaction | Yes | No | No |
-| Data Interaction | No | No | No |
-| Material Interaction | Yes | No | Yes |
-| Spatial Interaction | Yes | No | No |
+| Sub System 1  | Sub System 2 | Sub system 3 | 
+| --- | --- | --- | 
+| Energy Interaction | Yes | Yes | 
+| Data Interaction | Yes | No | 
+| Material Interaction | No | Yes | 
+| Spatial Interaction | No | No | 
 
 
-**Explanation:** There is energy, material and spatial interaction between subsystem 1 and subsystem 2 and there is a material interaction between subsystem 1 and 4. The mechanical energy is required to pull the wire from the storage roller and the wires are passed into feeding rollers. Since the length of wire is limited the bending and storing unit must be closer. The same wire is passing from storage roller to copper tube.
+**Explanation:** Material is passed into the feeder by mechanical energy. Within subsystem 1 and 2 there is a data (length of the wire) flow through electrical energy. Within subsystem 1 and 3 wire as a material is passed to feeder by using mechanical energy.
 
 
-
-| Sub System 2  | Sub System 1 | Sub system 3 | Sub System 4 |
-| --- | --- | --- | --- |
-| Energy Interaction | Yes | Yes | Yes |
-| Data Interaction | No | Yes | No |
-| Material Interaction | Yes | No | Yes |
-| Spatial Interaction | Yes | No | No |
-
-
-**Explanation:** material is passed into the feeder by mechanical energy. Within subsystem 2 and 3 there is a data (shape of the wire) flow through electrical energy. Within subsystem 2 and 4 wire as a material is passed to feeder by using mechanical energy.
+| Sub System 2  | Sub System 1 | Sub system 3 | 
+| --- | --- | --- | 
+| Energy Interaction | Yes | No | 
+| Data Interaction | Yes | Yes | 
+| Material Interaction | No | No | 
+| Spatial Interaction | No | No | 
 
 
+**Explanation:** Within subsystem 2 and 3 there is a data (shape of the wire) flow through electrical energy. Within subsystem 2 and 4 wire as a material is passed to feeder by using mechanical energy.
 
 
 
-| Sub System 3  | Sub System 1 | Sub system 2 | Sub System 4 |
-| --- | --- | --- | --- |
-| Energy Interaction | No | Yes | No |
-| Data Interaction | No | Yes | yes |
-| Material Interaction | No | No | No |
-| Spatial Interaction | No | No | No |
 
 
-**Explanation:** Within subsystem 2 and 3 there is a data (shape of the wire) flow through electrical energy. There is data interaction between subsystem 3 and 4. The data is flows through input into the bender to bend the wire in according shapes.
+| Sub System 3  | Sub System 1 | Sub system 2 | 
+| --- | --- | --- | 
+| Energy Interaction | Yes | No | 
+| Data Interaction | No | Yes | 
+| Material Interaction | Yes | No | 
+| Spatial Interaction | No | No | 
 
 
-
-| Sub System 4  | Sub System 1 | Sub system 2 | Sub System 3 |
-| --- | --- | --- | --- |
-| Energy Interaction | No | Yes | No |
-| Data Interaction | No | No | yes |
-| Material Interaction | Yes | Yes | No |
-| Spatial Interaction | No | No | No |
+**Explanation:** There is a material interaction between subsystem 3 and 1. The wire is passed into bender through storage unit for bending. Within subsystem 3 and 1 wire as a material is passed to feeder by using mechanical energy. There is data interaction between subsystem 3 and 2. The data is flows through input into the bender to bend the wire in according shapes. 
 
 
-**Explanation:** there is a material interaction between subsystem 4 and 1. The wire is passed into bender through storage unit for bending. Within subsystem 2 and 4 wire as a material is passed to feeder by using mechanical energy. There is data interaction between subsystem 3 and 4. The data is flows through input into the bender to bend the wire in according shapes.
