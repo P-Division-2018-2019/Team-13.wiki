@@ -32,3 +32,7 @@
 |   2   |      DC           |      metal and copper          |     300rpm         |        2        |
 |   3   |Bolts              |metal                           | 4*M4 100mm         |      10         |
 |   4   |nuts               |metal                           | 12*M4              |      10         |
+
+# 3D model of the system
+![sys](https://user-images.githubusercontent.com/46952668/57270794-715a3800-70aa-11e9-9f49-15011a471e97.PNG)
+## Flow chart:
