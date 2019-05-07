@@ -1,5 +1,5 @@
 ## Sprint 1
-## model of the subsystem 1
+## Model of the subsystem 1
 
 ![sprint1](https://user-images.githubusercontent.com/46952668/57223252-13364200-7023-11e9-9cbc-729f3e779341.PNG)
 
@@ -14,6 +14,8 @@
 ## 3D model of the subsystem 2
 ![sprint3](https://user-images.githubusercontent.com/46952668/57269718-1f171800-70a6-11e9-855f-874956285254.PNG)
 ## Circuit diagram
+![image](https://user-images.githubusercontent.com/46952668/57298689-70e49000-70f0-11e9-850f-baff255bc5b2.png)
+
 
 ## Bill of materials
 ![image](https://user-images.githubusercontent.com/46952668/57269923-fa6f7000-70a6-11e9-82a3-b71ce321b9a1.png)
